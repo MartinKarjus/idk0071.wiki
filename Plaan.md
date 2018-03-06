@@ -62,3 +62,16 @@ Näide sellest, kuidas võiks mäng välja näha.
 
 
 
+Esimene meeting:
+12.veebruar 14:00 raamatukogu
+Arutasime, mida võiks teha ning mida me selleks kasutame. Umbkaudne tööjaotus - milles keegi osavam on.
+Henry - backend; Martin-Frontend; Kristiine - Frontend
+Tiimmiitingu lõpuks jõudsime kokkuleppele, et teeme 2D platvormidega mängu, mida saab mängida kaks mängijat korraga.
+
+Teine meeting:
+19.veebruar 14:00 raamatukogu
+Iteratsioonide paika panemine. Programmide alla laadimine ning tööle panemine. Täpsem tööjaotus.
+
+Kolmas meeting:
+6.märts 8:00 raamatukogu
+viimane viimistlus ja arutelu enne iteratsiooni. Mis me siis ikkagi saime tehtud? Mis kellegi murekohad olid, mis meil tegemata jäi. 
