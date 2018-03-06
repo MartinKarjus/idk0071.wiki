@@ -62,6 +62,7 @@ Näide sellest, kuidas võiks mäng välja näha.
 
 
 -----------------------------------------------------------------------------------------------
+memod
 
 Esimene meeting:
 12.veebruar 14:00 raamatukogu
