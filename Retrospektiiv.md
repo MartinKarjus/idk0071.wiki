@@ -20,3 +20,6 @@ Mis on vajalik-
 Koodi kommenteerimine.
 Parem koodi struktureerimine.
 Mis iganes frameworki edasi kasutame, on vaja rohkem seda selgeks saada.
+
+Mida teeme aga mida võiks vähem teha-
+Vähem aega kulutada õppimise ja rohkem tegemise peale
