@@ -77,3 +77,7 @@ Iteratsioonide paika panemine. Programmide alla laadimine ning tööle panemine.
 Kolmas meeting:
 6.märts 8:00 raamatukogu
 viimane viimistlus ja arutelu enne iteratsiooni. Mis me siis ikkagi saime tehtud? Mis kellegi murekohad olid, mis meil tegemata jäi. 
+
+Neljas meeting:
+15 märts 14.00 raamatukogus
+Teise iteratsiooni tegevusplaani koostamine, uute frameworkide arutamine ja esialgne tutvumine nendega. Järgmiseks nädalaks phaseri-ga tutvumine ja väikse mängu tegemine selles.
