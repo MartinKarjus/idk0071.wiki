@@ -10,8 +10,8 @@ S: kui tuleb input, saadab tuleva inputi mängjatatele, kes ei ole sama IDga
  json midagi sellist:
  {
   for_who: [id1, id2, id3],
-actions [
-  [\
+actions: [
+  [
   who_acted: actorID
   what_did: inputLeft
   cords: [x, y]\
