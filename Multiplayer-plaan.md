@@ -1,4 +1,4 @@
-C: player vajutab nupule play ja spammib serverile play requesti, saadan oma ID
+C: player vajutab nupule play ja spammib serverile play requesti, saadan oma ID<br>
 C: player2 vajutab nupule play ja spammib serverile play requesti, saadan oma ID
 S: saadab vastuseks mängja paari(ID-d)
 C: mõlemad loovad serveriga stompClient connectioni
