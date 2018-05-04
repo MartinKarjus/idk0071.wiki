@@ -1,0 +1,1 @@
+![](https://github.com/MartinKarjus/idk0071/blob/master/ABtesting/pilt1.PNG?raw=true)
