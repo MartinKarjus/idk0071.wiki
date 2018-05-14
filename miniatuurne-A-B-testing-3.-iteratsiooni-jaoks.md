@@ -7,6 +7,5 @@ Küsitlusest tuli välja, et kõige populaarsem varjant on teine. 1. varjant oli
 
 Küsitluse tegime 23 inimese hulgas(11(1. disain) + 12(2. disain)).
 
-
-1. disaini puhul heaks pooleks oli see, et see läks platformeri droidiga hästi kokku, taust sobis samuti paremini kokku
-2. disaini puhul heaks pooleks oli see, et toon oli neutraalne, kuid halvaks pooleks oli see, et 
+1. disaini puhul heaks pooleks oli see, et toon ei ole neutraalne ning ei lähe taustaga hästi kokku
+2. disaini puhul heaks pooleks oli see, et see toon oli neutraalne ning läks platformeri droidiga hästi kokku, taust sobis samuti paremini kokku
