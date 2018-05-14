@@ -1,1 +1,1 @@
-Welcome to the idk0071 wiki!
+Meie toode on 2D multiplayer platformer. Mängus on võimalik hüpata platvormidel, võistelda teise kasutaja vastu närvesöövas mängus, kus igakord on erinev map ning on vaja eemale hoida oradest. Meie suurepärane mäng on suundatud igale vanusgrupile.
